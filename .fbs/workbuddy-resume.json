@@ -1,0 +1,23 @@
+{
+  "$schema": "fbs-session-resume-v1",
+  "snapshotSource": "agent-update",
+  "currentStage": "S3",
+  "lastAction": "完成ch37持续升级技能（约1.3万字，~13,406字符）",
+  "nextSuggested": "写 ch38（打造个人开发者品牌，1.5万字）—— 全书最后一章！",
+  "nextRecommendations": [
+    "写 ch38（打造个人开发者品牌，1.5万字）—— 全书最后一章！"
+  ],
+  "bookTitle": "从零到独立开发者：HarmonyOS NEXT应用开发实战",
+  "wordCount": "~73.8万字（ch01-ch37实测）",
+  "chapterCount": 38,
+  "completedCount": 37,
+  "archivedCount": 3,
+  "chapterCountSource": "chapter-status",
+  "dataCompatVersion": "resume-v1",
+  "updatedAt": "2026-05-08T21:52:25+08:00",
+  "kpi": {
+    "resumeSnapshotFresh": true,
+    "schemaStable": true,
+    "compatibilityMode": false
+  }
+}

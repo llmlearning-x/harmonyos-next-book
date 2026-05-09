@@ -1,0 +1,23 @@
+{
+  "_schema": "book-memory-snapshot-v1",
+  "_generated": "2026-05-08T05:21:07.247Z",
+  "_bookRoot": "/Users/fanghua/WorkBuddy/harmonyos-next-book",
+  "profileId": null,
+  "version": "2.0.2",
+  "bookContext": {
+    "bookName": null,
+    "currentChapter": null,
+    "glossaryTerms": [],
+    "chapterCount": 46
+  },
+  "learnedStyle": {
+    "tone": {},
+    "vocabulary": {},
+    "sentenceStructure": {}
+  },
+  "userPreferences": null,
+  "workContext": null,
+  "adaptationMode": "balanced",
+  "totalLearningSessions": 0,
+  "lastUpdated": null
+}

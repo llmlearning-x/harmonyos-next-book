@@ -1,0 +1,21 @@
+# macOS
+.DS_Store
+
+# WorkBuddy 会话记忆（运行时生成）
+.workbuddy/memory/
+
+# 备份文件
+*.backup
+*.bak
+
+# 编辑器临时文件
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+
+# 若后续添加构建输出
+node_modules/
+dist/
+build/

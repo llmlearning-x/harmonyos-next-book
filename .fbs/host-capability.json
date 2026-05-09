@@ -1,0 +1,165 @@
+{
+  "$schema": "fbs-workbuddy-host-capability-v2",
+  "detectedAt": "2026-05-08T12:17:06.893Z",
+  "cacheTtlMinutes": 60,
+  "channel": "workbuddy-marketplace",
+  "hostType": "workbuddy",
+  "bookRoot": "/Users/fanghua/WorkBuddy/harmonyos-next-book",
+  "skillRoot": "/Users/fanghua/.workbuddy/skills/fbs-bookwriter",
+  "nodeEnv": {
+    "ok": true,
+    "version": "v22.14.0",
+    "execPath": "/usr/local/bin/node",
+    "minRequired": "18.0.0"
+  },
+  "git": {
+    "available": true,
+    "version": "Git-155)"
+  },
+  "workbuddy": {
+    "homeDir": "/Users/fanghua/.workbuddy",
+    "settingsPath": "/Users/fanghua/.workbuddy/settings.json",
+    "skillsMarketplaceRoot": "/Users/fanghua/.workbuddy/skills-marketplace",
+    "skillsMarketplaceSkillsDir": "/Users/fanghua/.workbuddy/skills-marketplace/skills",
+    "installedSkillsDir": "/Users/fanghua/.workbuddy/skills",
+    "profilePaths": {
+      "userProfilePath": "/Users/fanghua/.workbuddy/USER.md",
+      "identityPath": "/Users/fanghua/.workbuddy/IDENTITY.md",
+      "soulPath": "/Users/fanghua/.workbuddy/SOUL.md",
+      "preferredMemoryDir": "/Users/fanghua/.workbuddy/memory",
+      "memoryDir": "/Users/fanghua/.workbuddy/memory",
+      "legacyMemeryDir": "/Users/fanghua/.workbuddy/memery"
+    }
+  },
+  "markers": {
+    "workbuddyHomeExists": true,
+    "settingsExists": true,
+    "skillsMarketplaceRootExists": true,
+    "skillsMarketplaceSkillsExists": true,
+    "installedSkillsDirExists": true,
+    "userProfileExists": true,
+    "identityExists": true,
+    "soulExists": true,
+    "memoryDirExists": true,
+    "legacyMemeryDirExists": true,
+    "channelManifestExists": true
+  },
+  "plugins": {
+    "requiredTier2": [
+      "pptx",
+      "pdf",
+      "docx",
+      "xlsx",
+      "playwright-cli",
+      "find-skills"
+    ],
+    "enabled": [
+      "agent-browser",
+      "document-skills",
+      "find-skills",
+      "playwright-cli",
+      "skills-sec-audit"
+    ],
+    "available": [
+      "playwright-cli",
+      "find-skills"
+    ],
+    "missing": [
+      "pptx",
+      "pdf",
+      "docx",
+      "xlsx"
+    ]
+  },
+  "tier1": {
+    "marketplaceAvailable": true,
+    "relevantSkills": {
+      "checked": [
+        "agent-team-orchestration",
+        "autoresearch",
+        "citation-manager",
+        "content-factory",
+        "content-ops",
+        "content-repurposer",
+        "deck-generator",
+        "deep-research",
+        "humanizer",
+        "minimax-docx",
+        "minimax-pdf",
+        "multi-search-engine",
+        "nano-pdf",
+        "notebooklm-studio",
+        "pptx-generator",
+        "web-search-exa",
+        "wechat-article-search"
+      ],
+      "available": [
+        "agent-team-orchestration",
+        "autoresearch",
+        "citation-manager",
+        "content-factory",
+        "content-ops",
+        "content-repurposer",
+        "deck-generator",
+        "deep-research",
+        "humanizer",
+        "minimax-docx",
+        "minimax-pdf",
+        "multi-search-engine",
+        "nano-pdf",
+        "notebooklm-studio",
+        "pptx-generator",
+        "web-search-exa",
+        "wechat-article-search"
+      ],
+      "missing": [],
+      "availableCount": 17
+    },
+    "marketplaceSummary": "17/17",
+    "marketplaceSummaryNote": "已安装/可探测的 Tier1 技能数与仓库声明的相关技能总数之比；未全部安装为正常情况，将按 provider 降级链路执行"
+  },
+  "workbuddyFeatures": {
+    "resumeSnapshotSupported": true,
+    "profileBridgeAvailable": true,
+    "presentationBridgeSupported": true,
+    "packagedChannelManifest": "/Users/fanghua/.workbuddy/skills/fbs-bookwriter/workbuddy/channel-manifest.json"
+  },
+  "binaryToolchain": {
+    "registryVersion": 1,
+    "lastUpdated": 1778240677657,
+    "pythonManagedVersion": null,
+    "pythonManagedPath": null,
+    "nodeDetectedPath": "/usr/local/bin/node",
+    "nodeDetectedVersion": "22.14.0"
+  },
+  "workbuddyGenieVersion": null,
+  "skillVersion": {
+    "runtime": "2.1.2",
+    "target": "2.1.2",
+    "sources": {
+      "workbuddyChannelManifest": "2.1.2",
+      "packageJson": "2.1.2",
+      "pluginMeta": "2.1.2"
+    },
+    "mismatch": false,
+    "upgradeMode": "overwrite-code",
+    "recommendUpgrade": false
+  },
+  "dataCompatibility": {
+    "status": "compatible",
+    "issueCount": 0,
+    "issues": [],
+    "mode": "standard",
+    "note": "当前数据结构与 2.1.2 兼容。"
+  },
+  "routingMode": "hybrid",
+  "routingModeExplain": "WorkBuddy 宿主能力 + 本地脚本双轨可用，按恢复优先模式运行",
+  "recommendedEntry": "resume-first",
+  "compatibilityMode": "standard",
+  "recommendedActions": [
+    "优先读取 .fbs/workbuddy-resume.json，走恢复优先开场",
+    "可优先使用 WorkBuddy 本地市场技能：agent-team-orchestration、autoresearch、citation-manager、content-factory、content-ops、content-repurposer",
+    "已启用 WorkBuddy 插件：playwright-cli、find-skills",
+    "以下插件当前未启用：pptx、pdf、docx、xlsx"
+  ]
+}

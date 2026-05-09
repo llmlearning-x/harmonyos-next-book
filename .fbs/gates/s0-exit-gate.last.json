@@ -1,0 +1,29 @@
+{
+  "gateId": "s0-exit-gate",
+  "updatedAt": "2026-05-08T05:12:32.579Z",
+  "code": 0,
+  "message": "S0 exit gate passed",
+  "readyToExitS0": true,
+  "currentStage": "S0",
+  "skipped": false,
+  "trackCount": 5,
+  "materialCount": 10,
+  "requiredMaterialCount": 10,
+  "checks": [
+    {
+      "id": "author_meta",
+      "ok": true,
+      "detail": "author-meta.md 已就绪"
+    },
+    {
+      "id": "material_enough",
+      "ok": true,
+      "detail": "素材条数达标（10/10）"
+    },
+    {
+      "id": "user_confirm_advance",
+      "ok": true,
+      "detail": "已确认推进 S0→S1"
+    }
+  ]
+}
